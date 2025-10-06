@@ -1,16 +1,18 @@
-## Hi there 👋
+Welcome to Beautyoura! 💅
 
-<!--
-**beautyoura/beautyoura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there! I’m the creator behind Beautyoura, your ultimate destination for everything nails — from elegant nail art ideas to perfect manicure care.
 
-Here are some ideas to get you started:
+At Beautyoura, we share:
+💅 Stunning nail art & trendy designs
+🌸 Step-by-step manicure & pedicure guides
+✨ Nail care tips for healthy, strong nails
+🎨 Seasonal and bridal nail inspiration
+💖 Product reviews & DIY nail hacks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Discover more on our website → https://beautyoura.com/
+
+Let’s Connect 💕
+🌐 Website: https://beautyoura.com/
+
+📸 Instagram: (https://www.instagram.com/beautyoura2/)
+📧 Email: (beautyoura2@gmail.com)
